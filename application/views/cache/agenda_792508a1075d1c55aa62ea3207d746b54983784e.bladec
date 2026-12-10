@@ -1,0 +1,139 @@
+<?php $_shouldextend[1]=1; ?>
+<?php $this->startSection('content'); ?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+ <meta charset="UTF-8">
+ <title>Agenda – Avril 2026</title>
+ <link rel="stylesheet" href="agenda.css">
+</head>
+<body>
+
+ <div class="header">
+ <button class="nav-btn-prev">Mars</button>
+
+ <div class="titre">
+ <div class="titre-barre"></div>
+ <h1>Avril 2026</h1>
+ </div>
+
+ <button class="nav-btn next">Mai</button>
+ </div>
+
+ <table class="calendrier">
+ <thead>
+ <tr>
+ <th>Lundi</th>
+ <th>Mardi</th>
+ <th>Mercredi</th>
+ <th>Jeudi</th>
+ <th>vendredi</th>
+ <th>Samedi</th>
+ <th>Dimanche</th>
+ </tr>
+ </thead>
+ <tbody>
+
+ <tr>
+ <td class="vide"></td>
+ <td class="vide"></td>
+ <td><span class="num-jour">1</span></td>
+ <td><span class="num-jour">2</span></td>
+ <td><span class="num-jour">3</span></td>
+ <td>
+ <span class="num-jour">4</span>
+ <div class="event">
+ <div class="event-barre rose"></div>
+ <div class="event-info">
+ <span class="event-heure">20:00</span>
+ <span class="event-nom">BOODER</span>
+ </div>
+ </div>
+ </td>
+ <td>
+ <span class="num-jour">5</span>
+ <div class="event">
+ <div class="event-barre teal"></div>
+ <div class="event-info">
+ <span class="event-heure">16:00</span>
+ <span class="event-nom">BOODER</span>
+ </div>
+ </div>
+ </td>
+ </tr>
+
+ <tr>
+ <td><span class="num-jour">6</span></td>
+ <td><span class="num-jour">7</span></td>
+ <td><span class="num-jour">8</span></td>
+ <td><span class="num-jour">9</span></td>
+ <td>
+ <span class="num-jour">10</span>
+ <div class="event">
+ <div class="event-barre teal"></div>
+ <div class="event-info">
+ <span class="event-heure">20:00</span>
+ <span class="event-nom">STEF<br>SANSEVERINO</span>
+ </div>
+ </div>
+ </td>
+ <td><span class="num-jour">11</span></td>
+ <td><span class="num-jour">12</span></td>
+ </tr>
+
+ <tr>
+ <td><span class="num-jour">13</span></td>
+ <td><span class="num-jour">14</span></td>
+ <td><span class="num-jour">15</span></td>
+ <td><span class="num-jour">16</span></td>
+ <td><span class="num-jour">17</span></td>
+ <td><span class="num-jour">18</span></td>
+ <td><span class="num-jour">19</span></td>
+ </tr>
+
+ <tr>
+ <td><span class="num-jour">20</span></td>
+ <td><span class="num-jour">21</span></td>
+ <td>
+ <span class="num-jour">22</span>
+ <div class="event">
+ <div class="event-barre rose"></div>
+ <div class="event-info">
+ <span class="event-heure">20:00</span>
+ <span class="event-nom">J'AVAIS MA PETITE<br>ROBE A FLEURS</span>
+ </div>
+ </div>
+ </td>
+ <td><span class="num-jour">23</span></td>
+ <td>
+ <span class="num-jour">24</span>
+ <div class="event">
+ <div class="event-barre teal"></div>
+ <div class="event-info">
+ <span class="event-heure">20:00</span>
+ <span class="event-nom">STEF<br>SANSEVERINO</span>
+ </div>
+ </div>
+ </td>
+ <td><span class="num-jour">25</span></td>
+ <td><span class="num-jour">26</span></td>
+ </tr>
+
+ <tr>
+ <td><span class="num-jour">27</span></td>
+ <td><span class="num-jour">28</span></td>
+ <td><span class="num-jour">29</span></td>
+ <td><span class="num-jour">30</span></td>
+ <td class="vide"></td>
+ <td class="vide"></td>
+ <td class="vide"></td>
+ </tr>
+
+ </tbody>
+ </table>
+
+</body>
+</html>
+
+<?php $this->stopSection(); ?>
+<?php if (isset($_shouldextend[1])) { echo $this->runChild('templates.app'); } ?>

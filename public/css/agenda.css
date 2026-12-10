@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #fff;
+  color: #0d1f2d;
+  padding: 32px 40px 48px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.nav-btn-prev,
+.nav-btn {
+  background-color: #0d1f2d;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 18px 36px;
+  border: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  min-width: 120px;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.nav-btn-prev {
+  border-bottom-left-radius: 50px;}
+
+.nav-btn-prev::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 7px;
+  height: 100%;
+  background-color: #4a8f7e;
+}
+
+.nav-btn.next {
+  border-bottom-right-radius: 50px;}
+
+.nav-btn.next::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 7px;
+  height: 100%;
+  background-color: #4a8f7e;
+}
+
+/* Titre "Avril 2026" */
+.titre {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.titre-barre {
+  width: 12px;
+  height: 35px;
+  background-color: #e8295c;
+  flex-shrink: 0;
+}
+
+.titre h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #0d1f2d;
+  letter-spacing: -0.01em;
+}
+
+
+.calendrier {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+}
+
+.calendrier thead th {
+  font-size: 0.95rem;
+  font-weight: 400;
+  text-align: left;
+  padding: 0 10px 14px;
+  color: #0d1f2d;
+}
+
+.calendrier tbody td {
+  box-shadow: 0 0 0 0.8px #0d1f2d;
+  vertical-align: top;
+  height: 130px;
+  padding: 8px 10px;
+  background-color: #fff;
+}
+
+.calendrier tbody td.vide {
+  box-shadow: none;
+  background-color: transparent;
+  height: 130px;
+}
+
+
+.num-jour {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: #0d1f2d;
+  margin-bottom: 6px;
+}
+
+
+.event {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.event-barre {
+  width: 4px;
+  min-height: 48px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.event-barre.rose { background-color: #e8295c; }
+.event-barre.teal { background-color: #4a8f7e; }
+
+.event-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.event-heure {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #0d1f2d;
+}
+
+.event-nom {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #0d1f2d;
+  text-transform: uppercase;
+  line-height: 1.25;
+}

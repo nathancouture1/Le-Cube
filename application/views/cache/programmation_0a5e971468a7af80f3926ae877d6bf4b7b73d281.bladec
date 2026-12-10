@@ -1,0 +1,54 @@
+<?php $_shouldextend[1]=1; ?>
+
+<?php $this->startSection('content'); ?>
+<link href="<?php echo \htmlentities(URL_CSS??'', ENT_QUOTES, 'UTF-8', false); ?>programmation.css" rel="stylesheet">
+
+<div class="programmation container">
+ <h1 class="titre"> Prochains spectacles </h1>
+ <?php 
+ $spectacles = listeSpectacles();
+ ?>
+
+ <?php $__currentLoopData = $spectacles; $this->addLoop($__currentLoopData);$this->getFirstLoop();
+ foreach($__currentLoopData as $spectacle): $loop = $this->incrementLoopIndices();  ?>
+ <div class="carte">
+ <div class="gauche">
+ <div id="<?php echo \htmlentities($spectacle['id']??'', ENT_QUOTES, 'UTF-8', false); ?>">
+ <img src="<?php echo \htmlentities(URL_PUBLIC . $spectacle['img_url']??'', ENT_QUOTES, 'UTF-8', false); ?>" alt="">
+ </div>
+ <h1><?php echo \htmlentities($spectacle['titrePrincipal']??'', ENT_QUOTES, 'UTF-8', false); ?></h1>
+ </div>
+
+ <div class="milieu">
+ <h2><?php echo \htmlentities($spectacle['titreSecondaire']??'', ENT_QUOTES, 'UTF-8', false); ?></h2>
+ <p><?php echo \htmlentities($spectacle['description']??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ <p class="duree">Durée : <?php echo \htmlentities(format_duration($spectacle['duree'])??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ </div>
+
+ <div class="droite">
+ <h1>Réserver</h1>
+ <?php $__currentLoopData = $spectacle['dates']; $this->addLoop($__currentLoopData);$this->getFirstLoop();
+ foreach($__currentLoopData as $date): $loop = $this->incrementLoopIndices();  ?>
+ <div class="infos <?php echo \htmlentities(array_key_exists($date['idRepresentation'], $billets) ? 'reserved' : ''??'', ENT_QUOTES, 'UTF-8', false); ?>">
+ <a href="index.php?page=billet&idRepresentation=<?php echo \htmlentities($date['idRepresentation']??'', ENT_QUOTES, 'UTF-8', false); ?>">
+ <div class="autresinfos">
+ <p><?php echo \htmlentities(format_date($date['date'], 'MMMM')??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ <h2><?php echo \htmlentities(format_date($date['date'], 'D')??'', ENT_QUOTES, 'UTF-8', false); ?></h2>
+ <p><?php echo \htmlentities(format_date($date['date'], 'Y')??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ </div>
+
+ <div class="heure">
+ <p><?php echo \htmlentities(format_date($date['date'], 'HH:mm')??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ </div>
+ </a>
+ </div>
+
+ <?php endforeach; $this->popLoop(); $loop = $this->getFirstLoop(); ?>
+ </div>
+ 
+ </div>
+ <?php endforeach; $this->popLoop(); $loop = $this->getFirstLoop(); ?>
+
+</div>
+<?php $this->stopSection(); ?>
+<?php if (isset($_shouldextend[1])) { echo $this->runChild('templates.app'); } ?>

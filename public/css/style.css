@@ -1,0 +1,405 @@
+/** General **/
+
+* {
+  padding: 0;
+  margin: 0;
+  line-height: 1;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Montserrat", sans-serif;
+}
+
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/** button **/
+
+.button {
+  text-decoration: none;
+  padding: 2rem;
+  padding-left: 3rem;
+  border-bottom-left-radius: 4rem 100% ;
+  display: flex;
+  align-items: center;
+  font-size: 1.6rem;
+  transition-property: transform;
+  transition-duration: 0.5s;
+  transition-timing-function: ease;
+}
+
+.menu a.button{
+  padding-left: 3rem;
+}
+
+.button:hover {
+  transform: scale(1.1,1.1);
+}
+
+.button i {
+  margin: 0 0.5rem;
+  font-size: 2rem;
+}
+
+.main-color {
+  background-color: #00192c;
+  color: #FFFFFF;
+}
+
+/** title **/
+
+.title {
+  font-size: 3rem;
+  font-weight: 600;
+}
+
+.title-gr {
+  padding-left: 0.5rem;
+  border-left: solid #e94669 1rem;
+}
+
+.title-gv {
+  padding-left: 0.5rem;
+  border-left: solid #48817c 1rem;
+}
+
+.title-dv {
+  padding-right: 0.5rem;
+  border-right: solid #48817c 1rem;
+  border-top: solid 1px #48817c;
+  border-bottom: solid 1px #48817c;
+  border-left: solid 1px #48817c;
+}
+
+.title-db {
+  padding-right: 0.5rem;
+  border-right: solid #c1fcf6 1rem;
+  border-top: solid 1px #c1fcf6;
+  border-bottom: solid 1px #c1fcf6;
+  border-left: solid 1px #c1fcf6;
+}
+
+.title-dr {
+  padding-right: 0.5rem;
+  border-right: solid #e94669 1rem;
+}
+
+/** Menu **/
+
+header {
+  position: fixed;
+  top:0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+header::before {
+  position: absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 6rem;
+  background-color:#00192c;
+  content: "";
+  z-index: -1;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 6em;
+}
+
+.logo {
+  margin-left: 2rem;
+  background-color: #00192c;
+  padding: 2rem 2rem 1rem 2rem;
+  border-radius: 0 0 4rem 4rem;
+}
+
+.logo img {
+  height: 15rem;
+}
+.menu nav {
+  display: flex;
+  align-items: center;
+}
+
+.menu a{
+  color: white;
+  font-size: 1.8rem;
+  text-decoration: none;
+  margin: 1rem;
+  padding: 1rem;
+  text-transform: capitalize;
+}
+
+a.menu-item:hover {
+  color: #e94669;
+}
+
+.color {
+  background-color: #48817c;
+  color: #00192c;
+}
+
+/** Hero **/
+
+.content {
+    margin-top: 6rem;
+}
+
+.hero {
+  min-height: 80rem;
+  background-image: url(../img/banner.png);
+  background-size: cover;
+  background-position: center;
+
+  border-bottom-left-radius: 25% 50% ;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.hero-txt {
+  backdrop-filter: blur(0.2rem);
+
+  max-width: 60rem;
+
+  color: white;
+  background-color: rgba(0,0,0,0.7);
+  border-radius: 4rem 0 0 4rem;
+  padding: 4rem 2rem 4rem 4rem ;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.hero-txt h2 {
+  font-size: 3rem;
+}
+
+.hero-txt h2 strong {
+  color: #e94669;
+}
+
+.hero-txt p {
+  margin: 2rem 0;
+  font-size: 1.6rem;
+  text-align: right;
+  line-height: 1.7;
+  letter-spacing: 0.2rem;
+}
+
+/** Prochainement **/
+
+.prochainement {
+  margin-top: 8rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.prochainement a {
+  align-self: flex-end;
+}
+
+.prochainement_wrapper {
+  display: flex;
+  margin: 4rem 0px;
+  
+  
+}
+
+.prochainement_wrapper .imghover{
+  background-color: #48817c;
+  position: relative; 
+  
+}
+
+.prochainement_wrapper > div {
+    width: 33%;
+}
+
+.prochainement_wrapper .imghover h3{
+  position: absolute;
+  text-align: center;
+  color: white;
+  border: 1px solid #c1fcf6;
+  padding: 10px;
+  margin-top: 10px;
+  font-weight: normal;
+  align-items: center;
+  right: 75px;
+  text-align: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+
+.prochainement_wrapper .imghover:hover img{
+  filter: grayscale(100) contrast(200%) brightness(80%) opacity(60%);
+ 
+ 
+}
+
+.prochainement_wrapper .imghover img{
+  width: 100%;
+  display: block;
+  height: 700px;
+  object-fit: cover;
+}
+.prochainement_wrapper .infos{
+    position: absolute;
+    bottom: -40px;
+    right: 0px;
+    background-color: #48817c; 
+    color: white;
+    padding: 8px 12px;
+    text-align: center;
+   
+}
+
+.prochainement_wrapper .infos .autresinfos{
+  background-color:white;
+  color: black;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-right: -11px;
+  margin-left: -11px;
+  margin-top: -7px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.prochainement_wrapper .heure{
+  margin-top: 10px;
+}
+
+.prochainement_wrapper .prochainementcontenu {
+  overflow:hidden;
+  margin : 20px;
+}
+
+.prochainementcontenu:nth-child(1) {
+    border-top-left-radius: 10%;
+}
+
+.prochainementcontenu:nth-child(3) {
+    border-top-right-radius: 10%;
+}
+
+
+.prochainement_wrapper .prochainementcontenu > h2{
+  margin-top: 20px;
+  margin-right: 20px;
+  text-align: left;
+  font-size: 20px;
+  max-width: 300px;
+}
+
+.categorie {
+  position: absolute;
+  top: 0.5rem;
+  left:50%;
+  transform: translateX(-50%);
+  font-size: 2rem;
+  padding: 5px 20px;;
+  border: solid 1px #c1fcf6;
+  color:white;
+  backdrop-filter: blur(20px);
+}
+
+/** apropos **/
+
+.apropos {
+  margin-top: 8rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.apropos_wrapper {
+    background-color:#00192c;
+    display: flex;
+    border:none;
+}
+
+.apropos_map {
+  flex-basis: 40%;
+  clip-path: polygon(75% 0, 100% 100%, 0% 100%, 0% 0%);
+}
+
+.apropos_map img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+}
+
+.apropos_contact {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-left: 2rem;
+  color: white;
+}
+
+.apropos_contact h3 {
+  font-size: 2.1rem;
+  margin: 2rem 0;
+}
+
+.apropos_contact span {
+  font-size: 1.6rem;
+  margin: 0.5rem;
+}
+
+.apropos_contact a {
+  margin-top: 2rem;
+  background: none;
+  border-top: solid 1px #e94669;
+  border-bottom: solid 1px #e94669;
+  border-left: solid 1px #e94669;
+}
+
+.apropos_logo {
+  display: flex;
+  align-items: center;
+  padding: 2rem;
+}
+
+.apropos_logo img {
+  width: 20rem;
+}
+
+/** footer **/
+
+footer {
+  margin-top: 8rem;
+  background-color:#00192c;
+  padding: 5rem 0;
+  text-align: center;
+  color:white;
+  font-size: 1.3rem;
+  
+  background: calc(50% - 200px) 0 / auto 65% no-repeat url(../img/cercleR.svg), calc(50% - 400px) 100% / auto 60% no-repeat url(../img/cercleB.svg), calc(50% + 150px) 0 / auto 65% no-repeat url(../img/cercleV.svg), linear-gradient(#00192c, #00192c);
+}
+
+footer a {
+  text-decoration: none;
+  color: white;
+}
+

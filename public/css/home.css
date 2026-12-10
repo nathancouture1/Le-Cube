@@ -1,0 +1,117 @@
+.conteneur { max-width: 860px;
+   margin: 0 auto; }
+
+.titre { 
+  display: flex; 
+  align-items: center;
+  gap: 12px; 
+  margin-bottom: 2rem; 
+  justify-content : center;
+}
+  
+.titre h1 { 
+  font-size : 3rem;
+  font-weight : 600;
+  letter-spacing: -0.3px; 
+  margin : 40px 0px 80px 0px;
+   border-left: solid #e94669 1rem;
+   padding-left: 0.5rem;
+}
+
+.ligne {
+  display: grid;
+  grid-template-columns: 160px 80px 1fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.meta { text-align: right; }
+.delai { 
+  font-size: 15px; 
+  font-weight: 600; 
+  margin-bottom: 4px; }
+.statistiques { font-size: 13px;
+   color: #1da575;
+    line-height: 1.7; }
+
+.carte-date {
+  background: #fff;
+  border: 1px solid #48817c;
+  overflow: hidden;
+  text-align: center;
+  width: 72px;
+}
+.mois { 
+  font-size: 10px; 
+  font-weight: 600; 
+  color: #555; 
+  padding: 5px 4px 2px; 
+}
+.jour { 
+  font-size: 26px; 
+  font-weight: 800; 
+  color: #1a1a1a; 
+  padding: 4px 0 2px; 
+  line-height: 1;
+ }
+.annee { 
+  font-size: 10px; 
+  padding-bottom: 4px;
+ }
+
+.heure { background: #e8384f; 
+  color: white; 
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 0; 
+  letter-spacing: 0.3px; 
+  padding-top: 5px;
+}
+
+.carte-spectacle {
+  background: #0f2d3f;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  height: 90px;
+  border-bottom-right-radius: 67px;
+  border: 1px solid  #0f2d3f ;
+
+}
+.vignette {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.vignette-placeholder {
+  width: 90px;
+  height: 90px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+}
+.nom-spectacle {
+  padding: 0 4px;
+  font-size: 24px;
+  font-weight: 750;
+  color: #48817c;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  text-align: start;
+  padding-bottom: 20px;
+}
+
+.Date{
+  background: #fff;
+  border: 1px  #48817c;
+  overflow: hidden;
+  text-align: center;
+  width: 72px;}
+
+.conteneur {
+  min-height: 80vh;
+}

@@ -1,0 +1,162 @@
+@media print {
+@page {size: portrait}
+
+:not(*:has( .billet), .billet, .billet *){
+display: none !important;
+}
+.billet {
+print-color-adjust:exact !important;
+margin: 1em !important;
+font-size: 200%;
+}
+html, body, .content, .container {
+height: auto;
+min-height: unset;
+margin: 0;
+}
+}
+
+
+
+.containerbillet {
+    display : flex;
+    flex-direction : column;
+    align-items : center;
+    min-height: 81vh;
+    
+}
+
+.containerbillet .titre {
+    font-size : 3rem;
+    font-weight : 600;
+    padding-left: 0.5rem;
+    border-left: solid #e94669 1rem;
+    margin : 40px 0px 0px 0px;
+    
+}
+
+.containerbillet .billet {
+    display : flex;
+    background-color : #00192c;
+    border-bottom-left-radius: 10%;
+    border : 2px solid black;
+    overflow : hidden;
+    position : relative;
+    isolation : isolate;
+    align-items: stretch;
+    width : 1000px;
+    height : 470px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+   
+}
+
+.containerbillet .billet .gauche{
+    flex-basis: 25%;
+    aspect-ratio: 1/2;
+}
+.containerbillet .billet .gauche img {
+    width: 300px;       
+    height: 100%;      
+    object-fit: cover;
+}
+
+.containerbillet .billet .milieu {
+    margin-top : 30px;
+    flex-basis: 50%;
+}
+.containerbillet .billet .milieu img {
+    width : 200px;
+    position : absolute;
+    z-index : -1;
+}
+
+.containerbillet .billet .milieu .cercleB {
+    width : 300px;
+     top : 350px;
+     left : 320px;
+}
+
+.containerbillet .billet .milieu .cercleR {
+    left : 280px;
+    top : 0px;
+}
+
+.containerbillet .billet .milieu .cercleV {
+     right: 250px;
+     top : 0px;
+}
+
+.containerbillet .billet .milieu table {
+    border-collapse : collapse;
+    width : 100%;
+    max-width : 400px;
+    color : white;
+    text-align : center;
+    margin : 40px 20px 20px 20px;
+    height : 300px;
+}
+
+.containerbillet .billet .milieu td {
+    border : 2px solid #48817c;
+    font-size : 2.5rem;
+    padding : 20px;
+}
+
+.containerbillet .billet .milieu .titreprincipal {
+    color : #c1fcf6;
+    font-weight : bold;
+}
+
+.containerbillet .billet .milieu .footer {
+    color : #48817c;
+    
+}
+
+.containerbillet .billet .droite {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    min-width: 250px;
+    flex-basis: 25%;
+    aspect-ratio: 1/1;
+}
+
+.containerbillet .billet .droite .haut {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    flex : 1;
+    aspect-ratio: 1/1;
+}
+
+.containerbillet .billet .droite .haut img {
+    max-width: 100%;
+    height: auto;
+}
+
+.containerbillet .billet .droite .bas {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    flex : 1;
+    aspect-ratio: 1/1;
+}
+
+.containerbillet .billet .droite .bas p {
+    font-size : 2.5rem;
+}
+
+
+.containerbillet .billetetbouton {
+    display : flex;
+    flex-direction : column;
+}
+
+.containerbillet .billetetbouton a {
+align-self: flex-end;
+}

@@ -1,0 +1,68 @@
+<?php $_shouldextend[1]=1; ?>
+<?php $this->startSection('content'); ?>
+ <section class="container hero">
+ <div class="hero-txt">
+ <h2><strong>Saison Culturelle</strong> 2025-2026</h2>
+ <p>Plus qu’un théâtre, le Cube est un centre culturel qui présente des spectacles vivants variés et ouverts
+ à tous les publics. Nous nous impliquons sur l’ensemble du territoire pour démocratiser l’accès à la culture
+ et au théâtre, en mettant en avant les relations humaines face au numérique.
+ </p>
+ <a class="button main-color title-db" href="<?php echo url_page('programmation'); ?>#<?php echo \htmlentities($spectacle['id']??'', ENT_QUOTES, 'UTF-8', false); ?>">Découvrir la programmation <i class='bx bx-right-arrow-alt'></i></a>
+ </div>
+ </section>
+
+ <section class="container prochainement">
+ <h1 class="title title-gr">Prochainement</h1>
+ <div class="prochainement_wrapper">
+ <?php $__currentLoopData = $spectacles; $this->addLoop($__currentLoopData);$this->getFirstLoop();
+ foreach($__currentLoopData as $spectacle): $loop = $this->incrementLoopIndices();  ?>
+ <div class="prochainementcontenu">
+ 
+ <div class='imghover'>
+ <a href="<?php echo url_page('programmation'); ?>#<?php echo \htmlentities($spectacle['id']??'', ENT_QUOTES, 'UTF-8', false); ?>">
+ <h3>COPRODUCTION</h3>
+ <img src="<?php echo \htmlentities(URL_PUBLIC . $spectacle['img_url']??'', ENT_QUOTES, 'UTF-8', false); ?>" alt="<?php echo \htmlentities($spectacle['titrePrincipal']??'', ENT_QUOTES, 'UTF-8', false); ?>">
+ </a>
+ <div class="infos">
+ <div class="autresinfos">
+ <p><?php echo \htmlentities(format_date(($spectacle['date']), 'MMMM')??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ <h2><?php echo \htmlentities(format_date(($spectacle['date']), 'D')??'', ENT_QUOTES, 'UTF-8', false); ?></h2>
+ <p><?php echo \htmlentities(format_date(($spectacle['date']), 'Y' )??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ </div>
+ <div class="heure">
+ <p><?php echo \htmlentities(format_date(($spectacle['date']), 'HH:mm')??'', ENT_QUOTES, 'UTF-8', false); ?></p>
+ </div>               
+ 
+ </div>
+ </div>
+ 
+ <h2><?php echo \htmlentities($spectacle['titrePrincipal']??'', ENT_QUOTES, 'UTF-8', false); ?></h2>
+ </div>
+ <?php endforeach; $this->popLoop(); $loop = $this->getFirstLoop(); ?>
+
+ 
+
+ </div>
+ <a class="button main-color title-dv" href="#">Consulter l'agenda</a>
+ </section>
+
+ <section class="container apropos">
+ <h1 class="title title-gv">Comment venir</h1>
+ <div class="apropos_wrapper">
+ <div class="apropos_map">
+ <img src="<?php echo \htmlentities(URL_IMG??'', ENT_QUOTES, 'UTF-8', false); ?>map.png" alt="">
+ </div>
+ <div class="apropos_contact">
+ <h3>Théâtre Le Cube</h3>
+ <span>28 place Faidherbe,</span>
+ <span>62300 Lens</span>
+ <span>Tél: 03 21 47 89 52</span>
+ <a class="button main-color title-dr" href="cube_theatre@gmail.com">Nous contacter <i class='bx bx-envelope' ></i></a>
+ </div>
+ <div class="apropos_logo">
+ <img src="<?php echo \htmlentities(URL_LOGO??'', ENT_QUOTES, 'UTF-8', false); ?>logo.svg" alt="">
+ </div>
+ </div>
+ </section>
+<?php $this->stopSection(); ?>
+<?php if (isset($_shouldextend[1])) { echo $this->runChild('templates.app'); } ?>

@@ -1,0 +1,7 @@
+{
+    "require": {
+        "eftec/bladeone": "^4.4",
+        "chillerlan/php-qrcode": "^3.0",
+        "nesbot/carbon": "^2.2"
+    }
+}

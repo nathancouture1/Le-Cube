@@ -1,0 +1,91 @@
+.titre-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 40px 0 80px 0;
+}
+
+.rectangle-rose {
+    width: 12px;
+    height: 30px;
+    background-color: #e05a7a;
+    margin-top: 30px;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    margin: 0; /* le margin est maintenant sur .titre-wrapper */
+    padding-top: 40px;
+}
+
+.login{
+
+    background-color: #00192c;
+    color: white;text-align: center;
+    padding-top: 100px;
+    border-bottom-right-radius: 90px;
+    background: calc(50% - 200px) 0 / auto 20% no-repeat url(../img/cercleR.svg), calc(50% - 80px) 100% / auto 35% no-repeat url(../img/cercleB.svg), calc(30% + 200px) 0 / auto 20% no-repeat url(../img/cercleV.svg), linear-gradient(#00192c, #00192c);
+    margin-left: 320px;
+    margin-right: 300px;
+    padding-bottom: 150px;
+}
+.Email{
+    padding-top: 25px;
+    font-size: 20px;
+}
+.Email p{
+    padding-right: 260px;
+    padding-bottom: 15px;
+}
+
+.Email [type="text"] {
+     padding: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border: none;
+}
+.MDP [type="password"] {
+    padding: 20px;
+    border: none;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.MDP{
+    padding-top: 50px;
+    font-size: 20px;
+
+
+}
+
+.MDP p{
+    padding-right: 200px;
+    padding-bottom: 15px; 
+
+}
+
+.bouton{
+    padding-top: 100px;
+}
+
+.bouton [type= "submit"]{
+    background-color: #00192c;
+    border-color: #c1fcf6;
+    color: white;
+    border-right: 10px solid #c1fcf6;
+    border-bottom-left-radius: 150px;
+    font-size: 1px;
+    font-size: 20px;
+    margin-top: 40px;
+    padding-top: 100px;
+    padding: 17px;
+
+
+}
+
+.connexion{
+min-height: 80vh;
+}
