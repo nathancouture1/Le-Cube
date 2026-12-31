@@ -82,6 +82,9 @@ Aucun pipeline de tests automatisés n'est en place.
 ## Documentation
 
 - [Blade](https://laravel.com/docs/blade)
+- [Composer](https://getcomposer.org/doc/)
+- [MySQL](https://dev.mysql.com/doc/)
+- [Git](https://git-scm.com/doc) : récupère et versionne le code.
 
 ## Gestion des versions
 
